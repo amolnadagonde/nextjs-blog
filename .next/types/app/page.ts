@@ -1,4 +1,4 @@
-// File: /Users/mrang/Documents/learnings/nextjs/linkedin-tut/01_04/src/app/page.tsx
+// File: /Users/mrang/Documents/learnings/nextjs/linkedin-tut/tut1-blog/src/app/page.tsx
 import * as entry from '../../../src/app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 
